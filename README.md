@@ -2,12 +2,12 @@
 
 Windows ve macOS paketleri [Releases](https://github.com/doguab/cpm-data-push-dist/releases/latest) altındadır.
 
-Son sürüm: [v1.2.0](https://github.com/doguab/cpm-data-push-dist/releases/tag/v1.2.0)
+Son sürüm: [v1.3.0](https://github.com/doguab/cpm-data-push-dist/releases/tag/v1.3.0)
 
-- Windows: [CpmDataPush.exe](https://github.com/doguab/cpm-data-push-dist/releases/download/v1.2.0/CpmDataPush.exe)
-- Windows zip: [CpmDataPush-win-x64.zip](https://github.com/doguab/cpm-data-push-dist/releases/download/v1.2.0/CpmDataPush-win-x64.zip)
-- Mac Apple Silicon: [CpmDataPush-osx-arm64.zip](https://github.com/doguab/cpm-data-push-dist/releases/download/v1.2.0/CpmDataPush-osx-arm64.zip)
-- Mac Intel: [CpmDataPush-osx-x64.zip](https://github.com/doguab/cpm-data-push-dist/releases/download/v1.2.0/CpmDataPush-osx-x64.zip)
+- Windows: [AlpedaCRM.exe](https://github.com/doguab/cpm-data-push-dist/releases/download/v1.3.0/AlpedaCRM.exe)
+- Windows zip: [AlpedaCRM-win-x64.zip](https://github.com/doguab/cpm-data-push-dist/releases/download/v1.3.0/AlpedaCRM-win-x64.zip)
+- Mac Apple Silicon: [AlpedaCRM-osx-arm64.zip](https://github.com/doguab/cpm-data-push-dist/releases/download/v1.3.0/AlpedaCRM-osx-arm64.zip)
+- Mac Intel: [AlpedaCRM-osx-x64.zip](https://github.com/doguab/cpm-data-push-dist/releases/download/v1.3.0/AlpedaCRM-osx-x64.zip)
 
 Kopyalanacak dosya klasörü: `\\ALPEDA02\CPMDOSYA`
 
